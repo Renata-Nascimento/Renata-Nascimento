@@ -9,18 +9,31 @@ Olá! Sou Renata, analista de dados em busca da minha primeira oportunidade prof
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![Google Colab](https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&color=525252)
 
-### Minhas Estatísticas
+### 💻 Projetos
+
+* ifood-data-analyst-case:
+  * Case técnico com dados fictícios da empresa iFood para análise e geração de insights em busca de oportunidades de negócio.
+  * https://github.com/Renata-Nascimento/ifood-data-analyst-case
+
+* Projeto-U02-CD:
+  * Projeto de análise sobre verbas do governo repassadas para os municípios do Rio Grande do Norte.
+  * https://github.com/Renata-Nascimento/Projeto-U02-CD
+
+* COVID-19-Dashboard:
+  * Processamento e análise dos dados brutos dos casos de COVID-19 para a criação de um painel interativo de dados.
+  * https://github.com/Renata-Nascimento/COVID-19-Dashboard
+
+* ebac-analise-exploratoria:
+  * Analisa os dados de logística e entregas da empresa Loggi no Distrito Federal para identificar oportunidades de otimização.
+  * https://github.com/Renata-Nascimento/ebac-analise-exploratoria
 
 <p align="left">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Renata-Nascimento&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Renata-Nascimento&layout=compact&langs_count=7&theme=tokyonight" />
-</p>
-
-### Projetos
-
-<p align="left">
-  <a href=https://github.com/Renata-Nascimento/ebac-data-M17>
-    <img height="150em" src="https://github-readme-stats.vercel.app/api/pin/?username=Renata-Nascimento&repo=ebac-data-M17&theme=tokyonight" />
+  <a href=https://github.com/Renata-Nascimento/ifood-data-analyst-case>
+    <img height="150em" src="https://github-readme-stats.vercel.app/api/pin/?username=Renata-Nascimento&repo=ifood-data-analyst-case&theme=tokyonight" />
+  <a href=https://github.com/Renata-Nascimento/Projeto-U02-CD>
+    <img height="150em" src="https://github-readme-stats.vercel.app/api/pin/?username=Renata-Nascimento&repo=Projeto-U02-CD&theme=tokyonight" />
+  <a href=https://github.com/Renata-Nascimento/COVID-19-Dashboard>
+    <img height="150em" src="https://github-readme-stats.vercel.app/api/pin/?username=Renata-Nascimento&repo=COVID-19-Dashboard&theme=tokyonight" />
   <a href=https://github.com/Renata-Nascimento/ebac-analise-exploratoria>
     <img height="150em" src="https://github-readme-stats.vercel.app/api/pin/?username=Renata-Nascimento&repo=ebac-analise-exploratoria&theme=tokyonight" />
 </p>
