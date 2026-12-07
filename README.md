@@ -15,6 +15,10 @@ Olá! Sou Renata, analista de dados em busca da minha primeira oportunidade prof
   * Case técnico com dados fictícios da empresa iFood para análise e geração de insights em busca de oportunidades de negócio.
   * https://github.com/Renata-Nascimento/ifood-data-analyst-case
 
+* Agrupamento_de_Obras_de_Arte
+  * Trabalho em grupo de agrupamento de obras de arte por gênero e estilo, com redução de dimensionalidade.
+  * https://github.com/AllaneE/Agrupamento_de_Obras_de_Arte 
+
 * Projeto-U02-CD:
   * Projeto de análise sobre verbas do governo repassadas para os municípios do Rio Grande do Norte.
   * https://github.com/Renata-Nascimento/Projeto-U02-CD
