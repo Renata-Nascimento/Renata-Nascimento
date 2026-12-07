@@ -27,17 +27,6 @@ Olá! Sou Renata, analista de dados em busca da minha primeira oportunidade prof
   * Analisa os dados de logística e entregas da empresa Loggi no Distrito Federal para identificar oportunidades de otimização.
   * https://github.com/Renata-Nascimento/ebac-analise-exploratoria
 
-<p align="left">
-  <a href=https://github.com/Renata-Nascimento/ifood-data-analyst-case>
-    <img height="150em" src="https://github-readme-stats.vercel.app/api/pin/?username=Renata-Nascimento&repo=ifood-data-analyst-case&theme=tokyonight" />
-  <a href=https://github.com/Renata-Nascimento/Projeto-U02-CD>
-    <img height="150em" src="https://github-readme-stats.vercel.app/api/pin/?username=Renata-Nascimento&repo=Projeto-U02-CD&theme=tokyonight" />
-  <a href=https://github.com/Renata-Nascimento/COVID-19-Dashboard>
-    <img height="150em" src="https://github-readme-stats.vercel.app/api/pin/?username=Renata-Nascimento&repo=COVID-19-Dashboard&theme=tokyonight" />
-  <a href=https://github.com/Renata-Nascimento/ebac-analise-exploratoria>
-    <img height="150em" src="https://github-readme-stats.vercel.app/api/pin/?username=Renata-Nascimento&repo=ebac-analise-exploratoria&theme=tokyonight" />
-</p>
-
 ### 📩 Entre em contato comigo
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/renatan/)
