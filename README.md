@@ -1,18 +1,20 @@
 ## Hi there 👋
 
-Olá! Sou Renata, analista de dados em busca da minha primeira oportunidade profissional na área. Aprendendo tudo sobre como trabalhar com dados. Estou no processo de transição de carreira. Inglês fluente.
+Olá! Sou Renata, Analista de Dados júnior | Python, SQL, Power BI e R | formada em Ecologia. Estou em processo de transição de carreira. Inglês fluente.
 
 ### 🛠 Habilidades e Ferramentas
 
-![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white)
 ![SQL](https://img.shields.io/badge/sql-%2340E0D0.svg?style=for-the-badge&logo=mysql&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Google Colab](https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&color=525252)
+![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white)
 
 ### 💻 Projetos
 
 * ifood-data-analyst-case:
-  * Case técnico com dados fictícios da empresa iFood para análise e geração de insights em busca de oportunidades de negócio.
+  * Case técnico inspirado em um desafio para analista de dados do iFood, usando um dataset público de marketing do Kaggle.
   * https://github.com/Renata-Nascimento/ifood-data-analyst-case
 
 * Agrupamento_de_Obras_de_Arte
